@@ -1,0 +1,35 @@
+{
+  "title": "MacroNet: Scale-Aware 2D Graph Learning for Efficient and Trustworthy Physicochemical Property Prediction",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Project Team",
+      "affiliation": "[affiliation removed]"
+    },
+    {
+      "name": "Project Team",
+      "affiliation": "[affiliation removed]"
+    },
+    {
+      "name": "Project Team",
+      "affiliation": "[affiliation removed]"
+    },
+    {
+      "name": "Project Team",
+      "affiliation": "[affiliation removed]"
+    }
+  ],
+  "keywords": [
+    "molecular property prediction",
+    "graph neural network",
+    "uncertainty quantification",
+    "physicochemical properties",
+    "multi-task learning",
+    "cheminformatics"
+  ],
+  "description": "Minimal source release of MacroNet, a scale-aware two-dimensional graph learning framework for efficient and uncertainty-aware prediction of molecular physicochemical properties. The repository contains the core model, training harness, dataset construction scripts, split-generation scripts, and data-source licensing metadata. Third-party measurement data are not redistributed."
+}
