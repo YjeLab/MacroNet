@@ -68,6 +68,15 @@ The code in this repository is released under the MIT License. **This license ap
 
 Third-party data remain subject to their original licenses and citation requirements. In particular, the IUPAC pKa source is distributed under `CC BY-NC 4.0`, which imposes a non-commercial restriction. See `data/README.md` and `data/raw/MANIFEST.csv` before using or redistributing any derived dataset.
 
+## Archival and citation
+
+The software is archived on Zenodo:
+
+- Concept DOI, always resolving to the latest version: <https://doi.org/10.5281/zenodo.24965024>
+- Version 1.0.0 DOI: <https://doi.org/10.5281/zenodo.24965025>
+
+When citing the software, please also cite the accompanying manuscript and the original dataset sources.
+
 ## License
 
 MIT License; see `LICENSE`.
