@@ -1,0 +1,6 @@
+source,file,bytes,sha256,url,license,notes,downloaded
+OPERA,opera/OPERA_Data.zip,78722022,9dc5d6387201df0f66e9472b034aeaa09ef7a47f705b9b5f50d7c9af8a1aadc3,https://github.com/NIEHS/OPERA,"MIT","Raw archive: BP/MP/WS/LogP/VP/HL 2.9 updates + QR SDFs + pKa + biodeg",2026-12-01
+AqSolDB,aqsoldb/data_curated.csv,3750252,363a42a4e4ea8e6039758146d34efdd95cde2da81c665316cacc1869e0a805ed,https://github.com/mcsorkun/AqSolDB/blob/master/results/data_curated.csv,"MIT","9,982 curated aqueous solubility records",2026-12-01
+Bradley,bradley/BradleyMeltingPointDataset.xlsx,2225265,e8a66818609bbad6b9a67844cd98cf5d18098724b9f5fd8e0413aaf97775aa12,https://doi.org/10.6084/m9.figshare.1031637,"CC0","28,645 melting point records; donotuse column",2026-12-01
+FlashPoint,flashpoint/integrated_dataset_public.csv,1734758,7caa4820a65fd4dd13a804d3dd136e724dbfd490431587506cb318b8dff25bb3,https://doi.org/10.6084/m9.figshare.9275210,"CC BY 4.0","14,696 flash point records (Sun et al. 2020)",2026-12-01
+IUPAC_pKa,iupac_pka/iupac_high-confidence_v2_4.csv,6891128,5cd5ca8bda1952be8b223bb1fbe681780de9335617f9f7c0ee2c8f8c6f01cbf3,https://github.com/IUPAC/Dissociation-Constants,"CC BY-NC 4.0","24,211 pKa measurements, 10,626 compounds",2026-12-01

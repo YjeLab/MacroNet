@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv*/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+nul
+
+# Local artifacts, large files, manuscripts, results, and checkpoints
+ckpts/
+logs/
+papers/
+packages/
+polish/
+results/
+tmp_refs/
+wheels/
+docs/
+*.pt
+*.ckpt
+*.safetensors
+*.npz
+*.pkl
+*.zip
+
+# Data are not redistributed in this repository; keep only access metadata
+data/*
+!data/README.md
+!data/raw/
+data/raw/*
+!data/raw/MANIFEST.csv
+
+# Minimal public source whitelist: core model, training, and data-build code only
+scripts/*
+!scripts/sse_net.py
+!scripts/sse_net_dendritic.py
+!scripts/train_sse_net.py
+!scripts/eval_utils.py
+!scripts/build_dataset.py
+!scripts/make_splits.py
